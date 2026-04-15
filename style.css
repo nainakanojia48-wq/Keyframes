@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 5%;
+}
+
+/* LEFT */
+.left {
+  width: 40%;
+}
+
+.left h1 {
+  font-size: 35px;
+}
+
+.left span {
+  color: #2a9df4;
+}
+
+.left p {
+  margin: 15px 0;
+  color: gray;
+}
+
+.left button {
+  padding: 12px 20px;
+  border: none;
+  background: #2a9df4;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.right {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
+/* ORBIT CONTAINER */
+.orbit {
+  width: 250px;
+  height: 250px;
+  position: relative;
+  animation: rotateOrbit 6s linear infinite;
+}
+
+/* IMAGE */
+.orbit img {
+  width: 100px;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: squeeze 6s ease-in-out infinite;
+}
+
+/* ROTATION (Orbit Effect) */
+@keyframes rotateOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* SQUEEZE EFFECT */
+@keyframes squeeze {
+  0%, 100% {
+    transform: translateX(-50%) scale(1,1);
+  }
+  25% {
+    transform: translateX(-50%) scale(1.2, 0.8);
+  }
+  50% {
+    transform: translateX(-50%) scale(0.8, 1.2);
+  }
+  75% {
+    transform: translateX(-50%) scale(1.1, 0.9);
+  }
+}
+        
